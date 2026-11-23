@@ -5,7 +5,7 @@ description: Practical craft for setting up and testing document-extraction agen
 
 # Getting information out of documents, reliably
 
-Distilled from 178 posts collected from Isaac Flath (@isaac_flath), mostly June–November 2026.
+Distilled from 179 posts collected from Isaac Flath (@isaac_flath), mostly June–November 2026.
 See "Where this comes from" for what the source misses.
 
 ## When to use this
@@ -602,20 +602,22 @@ scoping — never to rank vendors, never quoted to a client as a measured result
 
 ## Where this comes from
 
-178 items collected from one Instagram account: 154 reels, 16 story highlights, 7 stories, and 1
-carousel post. Two of the 178 were posted by a collaborator (Hamel Husain, @hamelsmu) rather than
+179 items collected from one Instagram account: 154 reels, 16 story highlights, 8 stories, and 1
+carousel post. Two of the 179 were posted by a collaborator (Hamel Husain, @hamelsmu) rather than
 by Isaac Flath, and many of the newest are two- and three-person conversations with Hamel Husain
 and a co-host, Alexis, so this is not quite one person's account. Nobody watched the videos —
 every claim rests on a caption plus an automated description of what was on screen, and those
 descriptions state that exact slide text, table cells and chart values were not captured.
-**31 of the 178 are caption-only**: the description service returned nothing, so only the written
-caption survives and whatever was demonstrated on screen is absent here. Most of those 31 are
+**32 of the 179 are caption-only**: the description service returned nothing, so only the written
+caption survives and whatever was demonstrated on screen is absent here. Most of those 32 are
 highlights with little caption text, so the practical loss is small, but a few are substantive —
 a redline comparison, a wide formula table, a timetable cost comparison, a scoring-tool version
 warning, the summative-versus-formative evaluation walkthrough that the "a wrong answer
 tells you the system failed" principle above rests on, and the seven-step roadmap carousel
 described in Core principles — and their numbers have no second
-source. All seven stories have no caption and no description at all, so nothing of them survives.
+source. Seven of the eight stories have no caption and no description at all, so nothing of them
+survives. The eighth has a caption but no description; the caption is an aside about making a mess
+while working on an explainer video, so nothing about document processing is lost with it.
 
 The descriptions themselves make mistakes worth knowing about. On one post the caption and the
 description describe different things. On another, the description calls Chandra "a human
@@ -713,6 +715,7 @@ little on its own — see "A leaderboard position is not information" in Core pr
 
 Every collected post is transcribed in full in TRANSCRIPTS.md, in the same folder
 as this file: caption plus the automated visual description, oldest first. The
-weekly sync appends new posts there. 30 posts have captions only — the description
-service returned nothing, so what was on screen is lost. All seven stories have neither
-caption nor description. Where caption and description disagree, trust the caption.
+weekly sync appends new posts there. 32 posts have captions only — the description
+service returned nothing, so what was on screen is lost. Seven of the eight stories have
+neither caption nor description, and the eighth has a caption only. Where caption and
+description disagree, trust the caption.

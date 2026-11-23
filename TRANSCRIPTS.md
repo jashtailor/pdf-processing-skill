@@ -4281,3 +4281,16 @@ Save it for your next document workflow. Comment PDF for details on PDF to Produ
 
 **On screen:** [not visible] The media-understanding service returned an empty description for this item after three attempts, and the CLI exposes no media URL, so the visual content could not be transcribed. Only the caption above is available.
 
+<!-- file: 2026-11-22-story-4036331357935916475.md -->
+### Working on a new explainer video and holy crap I made a mess
+
+- Date: 2026-11-22 14:56:54
+- Type: story
+- Author: @isaac_flath (Isaac Flath)
+- URL: https://www.instagram.com/stories/isaac_flath/4036331357935916475
+
+**Caption:** Working on a new explainer video and holy crap I made a mess
+😭
+
+**On screen:** [not visible] The media-understanding service returned an empty description for this item after three attempts, and the CLI exposes no media URL, so the visual content could not be transcribed. Only the caption above is available.
+
