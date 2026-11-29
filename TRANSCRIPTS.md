@@ -4294,3 +4294,21 @@ Save it for your next document workflow. Comment PDF for details on PDF to Produ
 
 **On screen:** [not visible] The media-understanding service returned an empty description for this item after three attempts, and the CLI exposes no media URL, so the visual content could not be transcribed. Only the caption above is available.
 
+
+<!-- file: 2026-11-27-DgPX7psSsZO.md -->
+### This OCR model reads a full PDF page in half a second, using just a CPU.
+
+- Date: 2026-11-27 01:37:44
+- Type: reel
+- Author: @100xengineers (100xEngineers) — not an Isaac Flath post; added manually on 2026-11-29 from a reel Jash sent for this library
+- URL: https://www.instagram.com/reel/DgPX7psSsZO/
+
+**Caption:** This OCR model reads a full PDF page in half a second, using just a CPU.
+
+OCRia-nano-1 by LlamaIndex turns invoices and reports into clean Markdown or JSON, fully offline. Link in the pinned comment.
+
+[AI OCR, PDF to Markdown, document parsing, offline AI, LlamaIndex]
+
+#AI #OCR #LlamaIndex #AIAgents #LocalAI
+
+**On screen:** A man in a purple hoodie presents OCRia-nano-1, a new small AI model from LlamaIndex for fast document parsing. He explains it can read a full page of a PDF in under a second — specifically 426 ms — on a CPU alone, without needing a GPU. The model has 8.1 million parameters, which he states is about 500 times smaller than the original 4-billion-parameter OCRia-1. A screenshot of a tweet confirms it runs on a single CPU core at 27.8 pages per second with 16 workers. The video demonstrates its function: dropping an invoice, contract, or scan into an app produces clean Markdown or JSON output with correct text, tables, and layout. It also reads multiple languages including Chinese, Japanese, Korean, Arabic, and Hebrew. Benchmark graphics claim it outperforms Tesseract, running 2 to 5 times faster while staying accurate. Key benefits highlighted are local processing for privacy, so documents never leave your system. Limitations noted are that it does not handle handwriting, charts, or complex tables, and it is free for personal use and small companies. The presenter directs viewers to a link in the pinned comment.
