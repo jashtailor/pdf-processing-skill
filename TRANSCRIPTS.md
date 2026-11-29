@@ -4326,3 +4326,25 @@ OCRia-nano-1 by LlamaIndex turns invoices and reports into clean Markdown or JSO
 #opensource #github #aitools #ocr #pdf #llm #rag #developers
 
 **On screen:** The video is a screen recording of the GitHub repository page for 'SoMark | OXR' (Optical Everything Recognition). A synthetic voiceover explains that OXR is an open-source model that converts PDFs and documents into clean Markdown or JSON for AI agents, preserving layout coordinates. On-screen text highlights key claims: #1 on three benchmarks (omniOCR-Bench, OmniDocBench, DocParsingBench), handles 13 content types including tables, formulas, handwriting, and code blocks, has only 1.3B parameters, and outperforms other parsers in speed and accuracy. The page shows benchmark charts and 'Parsing Examples' thumbnails for various document types. The narrator invites viewers to try it free without signup or run it locally, and to comment 'DOC' for the repo link.
+
+<!-- file: 2026-11-18-Df6AL_PmRD7.md -->
+### You can now parse any document with one 1.7B parameter model — dots-ocr
+
+- Date: 2026-11-18 18:25:30
+- Type: post
+- Author: @simplifyinai (Simplifying AI) — not an Isaac Flath post; added manually on 2026-11-29 from a post Jash sent for this library
+- URL: https://www.instagram.com/p/Df6AL_PmRD7/
+
+**Caption:** Comment “AI” to get the link and the full list of free AI resources.
+
+You can now parse any document with one 1.7B parameter model.
+
+It’s called dots-ocr.
+
+It reads text, tables and formulas from PDFs and images across 100+ languages.
+
+The same model reads the page and maps its layout in one pass.
+
+100% open-source.
+
+**On screen:** A three-slide carousel promoting the open-source model dots.ocr. Slide 1 shows a screenshot of the project's README page, noting that dots.ocr-1.5 can recognize virtually any human script, parse structured graphics into SVG, and process web screens, with a bold overlay: 'YOU CAN NOW PARSE ANY DOCUMENT WITH A 1.7B MODEL. 100% FREE.' Slide 2 shows an evaluation table with Elo scores where dots.ocr outperforms models such as MonkeyOCR-pro-3B and GLM-OCR, with text explaining it reads text, tables, and formulas from PDFs and images across 100+ languages in one pass and is 100% open-source. Slide 3 is a promotional card for the Simplifying AI account.
