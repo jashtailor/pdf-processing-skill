@@ -4348,3 +4348,15 @@ The same model reads the page and maps its layout in one pass.
 100% open-source.
 
 **On screen:** A three-slide carousel promoting the open-source model dots.ocr. Slide 1 shows a screenshot of the project's README page, noting that dots.ocr-1.5 can recognize virtually any human script, parse structured graphics into SVG, and process web screens, with a bold overlay: 'YOU CAN NOW PARSE ANY DOCUMENT WITH A 1.7B MODEL. 100% FREE.' Slide 2 shows an evaluation table with Elo scores where dots.ocr outperforms models such as MonkeyOCR-pro-3B and GLM-OCR, with text explaining it reads text, tables, and formulas from PDFs and images across 100+ languages in one pass and is 100% open-source. Slide 3 is a promotional card for the Simplifying AI account.
+
+<!-- file: 2026-12-02-Dgc2TBESHeL.md -->
+### Amazon just released a free trillion-parameter AI model. I tried to run it on my laptop.
+
+- Date: 2026-12-02 07:13:59
+- Type: reel
+- Author: @waitwhatdidyoudo (Wait what did you do?) — not an Isaac Flath post; added manually on 2026-12-04 from a reel Jash sent for this library
+- URL: https://www.instagram.com/reel/Dgc2TBESHeL/
+
+**Caption:** Summary: Amazon released a free trillion-parameter model built for company servers, not laptops. Use llmfit to check RAM and GPU for which open models will actually run, then run one locally with Ollama, free and offline. Private material goes to the local model; harder work goes to Claude with names removed. #localai #opensource #claude #ollama #aitools
+
+**On screen:** A low-poly animated skit: a user tries to run Amazon's 1.1-trillion-parameter Ergo model (about 600 GB) on a 16 GB laptop and fails, learns it is meant for company servers, and is pointed to llmfit — smaller models such as Qwen 3.5 9B and Gemma 4 12B fit 16 GB and can run offline with Ollama, keeping contracts and other private data local. Fine-tuning with Unsloth is mentioned, and harder tasks can still go to Claude with names redacted.
