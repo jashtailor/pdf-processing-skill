@@ -5,7 +5,7 @@ description: Practical craft for setting up and testing document-extraction agen
 
 # Getting information out of documents, reliably
 
-Distilled from 179 posts collected from Isaac Flath (@isaac_flath), mostly June–November 2026.
+Distilled from 180 posts collected from Isaac Flath (@isaac_flath), mostly June–November 2026.
 See "Where this comes from" for what the source misses.
 
 ## When to use this
@@ -101,6 +101,19 @@ can ask an engineer.
   isn't.** On a Fed table that slid one reader's headings out of place, another read every
   heading correctly — which settles the question of whether the page can be extracted at all,
   and stops you redesigning around a difficulty that isn't there.
+- **A made-up answer can fail in two different places, so check it in two steps.** Isaac
+  breaks a document pipeline into four stages — Parse, Retrieve, Extract, Evaluate — and
+  the checking in Extract works like this. First, a plain text match confirms the quote the
+  agent cites actually exists on the page; that catches the invented quote. Then a model
+  reads that passage and judges whether it actually supports the extracted value; that
+  catches the real quote attached to a value it doesn't back. Either check alone passes
+  the other kind of error.
+- **Sorting documents is a model job you can change without rebuilding anything.** In the
+  Retrieve stage — finding and sorting the documents before anything is pulled from them —
+  a model can tag each document's type and its yes/no features (Isaac's examples: bank
+  statement, pay stub, employment agreement, and features like "has equity compensation"),
+  the way filters sort search results by brand and size. Adding or changing a feature
+  means changing the instructions, not retraining a classifier each time.
 - **You cannot tell whether a change to your instructions helped by reading the instructions.**
   Two people ran the same question through a carefully written instruction, a stripped-down
   version of it, and no instruction at all. The answers were all over the place, and no
@@ -338,6 +351,14 @@ Each habit, and what it catches.
   lines on a medicine label, an NDC number and "Rx only", came back merged into one line.
   Whether that is a defect depends on who uses the output and what for — so answer that before
   you log it as one.
+- **If a model makes yes/no calls for you, test the caller as well as the calls.** *Catches*
+  a checker whose settings quietly decide your results. Two ways it goes wrong. Where the
+  confidence line sits trades one error for the other: set it strict and you miss real
+  cases, set it loose and you wave through bad ones — decide which mistake costs you more,
+  then test at that setting instead of accepting the default. And the order of the options
+  can change the answer: a model asked "is this A or B?" may favour whichever came first.
+  On your test set, swap the order and see whether the verdict flips; if it does, the
+  checker is guessing, not judging.
 - **When an answer is wrong, ask what the agent actually saw.** Many "it made that up" cases
   are "it never saw it" — wrong page, or an old version. If something is missing, crop to
   that spot and retry; page size and resolution are often the real cause.
@@ -356,6 +377,7 @@ Each habit, and what it catches.
 10. Checked for loops and cutoffs, and confirmed long legitimate pages weren't binned as failures?
 11. Decided, in advance, exact copy or tidied-up version — and checked for the one you chose?
 12. For anything wrong, checked what the agent actually saw before assuming it invented the answer?
+13. If a model checks or tags answers for you, tested the checker itself — its yes/no line, and whether swapping the option order flips its verdict?
 
 Can't answer one yet? That's the next thing to test, not a reason to skip ahead.
 
@@ -602,13 +624,13 @@ scoping — never to rank vendors, never quoted to a client as a measured result
 
 ## Where this comes from
 
-179 items collected from one Instagram account: 154 reels, 16 story highlights, 8 stories, and 1
-carousel post. Two of the 179 were posted by a collaborator (Hamel Husain, @hamelsmu) rather than
+180 items collected from one Instagram account: 155 reels, 16 story highlights, 8 stories, and 1
+carousel post. Two of the 180 were posted by a collaborator (Hamel Husain, @hamelsmu) rather than
 by Isaac Flath, and many of the newest are two- and three-person conversations with Hamel Husain
 and a co-host, Alexis, so this is not quite one person's account. Nobody watched the videos —
 every claim rests on a caption plus an automated description of what was on screen, and those
 descriptions state that exact slide text, table cells and chart values were not captured.
-**32 of the 179 are caption-only**: the description service returned nothing, so only the written
+**32 of the 180 are caption-only**: the description service returned nothing, so only the written
 caption survives and whatever was demonstrated on screen is absent here. Most of those 32 are
 highlights with little caption text, so the practical loss is small, but a few are substantive —
 a redline comparison, a wide formula table, a timetable cost comparison, a scoring-tool version

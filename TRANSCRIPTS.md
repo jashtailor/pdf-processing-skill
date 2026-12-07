@@ -4360,3 +4360,31 @@ The same model reads the page and maps its layout in one pass.
 **Caption:** Summary: Amazon released a free trillion-parameter model built for company servers, not laptops. Use llmfit to check RAM and GPU for which open models will actually run, then run one locally with Ollama, free and offline. Private material goes to the local model; harder work goes to Claude with names removed. #localai #opensource #claude #ollama #aitools
 
 **On screen:** A low-poly animated skit: a user tries to run Amazon's 1.1-trillion-parameter Ergo model (about 600 GB) on a 16 GB laptop and fails, learns it is meant for company servers, and is pointed to llmfit — smaller models such as Qwen 3.5 9B and Gemma 4 12B fit 16 GB and can run offline with Ollama, keeping contracts and other private data local. Fine-tuning with Unsloth is mentioned, and harder tasks can still go to Claude with names redacted.
+<!-- file: 2026-11-24-DgIw8wrhwJb.md -->
+### Document pipelines break down into Parse, Retrieve, Extract, and Evaluate, and decision mo
+
+- Date: 2026-11-24 12:02:03
+- Type: reel
+- Author: @isaac_flath (Isaac Flath)
+- URL: https://www.instagram.com/reel/DgIw8wrhwJb/
+
+**Caption:** Document pipelines break down into Parse, Retrieve, Extract, and Evaluate, and decision models fit best in Retrieve and Extract.
+
+Retrieve: Tag document types and binary facets without retraining a classifier every time you add or change a facet.
+
+Extract: After code confirms a cited quote exists on the page, check whether that passage actually supports the extracted value.
+
+The walkthrough ends with 2 issues I see with decision model usage. Quick summary of one of the topics from the PDF to Production course Joe and I taught a couple weeks ago.
+
+**On screen:** Source: automated media description returned by instagram-cli `media-understanding`. The CLI exposes no media file or frame, so the video/image was not viewed directly; the description below is the only visual evidence and is reproduced as returned.
+
+A man with glasses and a black shirt explains a four-part document processing framework: Parse, Retrieve, Extract, Evaluate. He focuses on how 'decision models' fit into retrieval and extraction, comparing them to search filters like selecting brand and size when shopping for pants. Using physical printouts of a Bank Statement, Pay Stub, and Employment Agreement labeled with sticky notes, he demonstrates tagging documents by type and facets like equity compensation, then filtering them. He details verification methods: using OCR to get source text and fuzzy matching to confirm a quoted citation actually exists in the document (catching 'quote not in document' hallucinations), and using a decision model to check if the passage supports the extracted value (catching 'unsupported meaning' hallucinations). He warns about two common mistakes: improperly setting thresholds for binary decisions, which involves a precision versus recall trade-off, and ignoring position bias in decision models, where the order of options can affect the outcome. The presentation is calm, instructional, and uses visual aids throughout.
+
+### On-screen or spoken text quoted in the description
+
+- [none quoted]
+
+### Gaps
+
+- Exact slide/overlay text, terminal output, table cells, and chart values beyond what the description quotes: [not visible]
+
