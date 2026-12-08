@@ -4388,3 +4388,15 @@ A man with glasses and a black shirt explains a four-part document processing fr
 
 - Exact slide/overlay text, terminal output, table cells, and chart values beyond what the description quotes: [not visible]
 
+
+<!-- file: 2026-11-19-Df7sbyXCDEk.md -->
+### phone-harness: Let AI Drive Your Phone
+
+- Date: 2026-11-19 10:12:06
+- Type: reel
+- Author: @githubsignals (Github Signals) — not an Isaac Flath post; added manually on 2026-12-08 from a reel Jash sent for this library
+- URL: https://www.instagram.com/reel/Df7sbyXCDEk/
+
+**Caption:** Summary: phone-harness lets a coding agent operate a real physical phone — scrolling, tapping and typing as a person would — on iPhone and Android using standard OS features, with no jailbreak and nothing risky installed on the phone. #AITools #Automation #MCP #Android #iPhone
+
+**On screen:** A screen-recorded explainer promoting phone-harness, showing an AI coding agent controlling a real iPhone or Android through standard OS features to scroll, tap and type. Detailed narration was not available from the media-understanding service for this reel.
