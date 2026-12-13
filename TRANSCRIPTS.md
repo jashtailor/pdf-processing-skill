@@ -4400,3 +4400,15 @@ A man with glasses and a black shirt explains a four-part document processing fr
 **Caption:** Summary: phone-harness lets a coding agent operate a real physical phone — scrolling, tapping and typing as a person would — on iPhone and Android using standard OS features, with no jailbreak and nothing risky installed on the phone. #AITools #Automation #MCP #Android #iPhone
 
 **On screen:** A screen-recorded explainer promoting phone-harness, showing an AI coding agent controlling a real iPhone or Android through standard OS features to scroll, tap and type. Detailed narration was not available from the media-understanding service for this reel.
+
+<!-- file: 2026-12-09-Dguli-qOKeO.md -->
+### icm-architect: Folders as Agent Architecture
+
+- Date: 2026-12-09 04:32:30
+- Type: post
+- Author: @githubprojects (Github Projects) — not an Isaac Flath post; added manually on 2026-12-13 from a post Jash sent for this library
+- URL: https://www.instagram.com/p/Dguli-qOKeO/
+
+**Caption:** Summary: For developers and agent users: organize multi-step work without writing orchestration code. icm-architect is an agent skill that turns a described workflow into numbered folders and markdown files you can open and inspect. Explore it here: osp.fyi/icm-architect
+
+**On screen:** A screenshot of the icm-architect GitHub README (dark mode): an agent skill that designs any process, idea, or problem into an ICM (Interpretable Context Methodology) workspace — folder structure as agent architecture — or restructures an existing folder/repo into one. It follows the open Agent Skills format (SKILL.md, read by Codex, Gemini CLI, Claude Code, Cursor, GitHub Copilot and others) and replaces orchestration code with structure: numbered folders carry sequencing, hierarchy carries context scoping, plain markdown files carry state. Based on the paper "Interpretable Context Methodology: Folder Structure as Agent Architecture" by Van Clief & McDermott. Verified repo: RinDig/icm-architect (not a fork, MIT, 11,881 stars at collection); starred on Jash's GitHub on 2026-12-13.
