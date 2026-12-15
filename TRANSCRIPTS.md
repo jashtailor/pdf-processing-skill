@@ -4412,3 +4412,15 @@ A man with glasses and a black shirt explains a four-part document processing fr
 **Caption:** Summary: For developers and agent users: organize multi-step work without writing orchestration code. icm-architect is an agent skill that turns a described workflow into numbered folders and markdown files you can open and inspect. Explore it here: osp.fyi/icm-architect
 
 **On screen:** A screenshot of the icm-architect GitHub README (dark mode): an agent skill that designs any process, idea, or problem into an ICM (Interpretable Context Methodology) workspace — folder structure as agent architecture — or restructures an existing folder/repo into one. It follows the open Agent Skills format (SKILL.md, read by Codex, Gemini CLI, Claude Code, Cursor, GitHub Copilot and others) and replaces orchestration code with structure: numbered folders carry sequencing, hierarchy carries context scoping, plain markdown files carry state. Based on the paper "Interpretable Context Methodology: Folder Structure as Agent Architecture" by Van Clief & McDermott. Verified repo: RinDig/icm-architect (not a fork, MIT, 11,881 stars at collection); starred on Jash's GitHub on 2026-12-13.
+
+<!-- file: 2026-12-14-Dg8cozqgG1S.md -->
+### /reframe: Lauren Tan's prompt translator skill (pstack)
+
+- Date: 2026-12-14 13:44:19
+- Type: reel
+- Author: @clipdai1y — not an Isaac Flath post; added manually on 2026-12-14 from a reel Jash sent for this library, asking what the translator skill was
+- URL: https://www.instagram.com/reel/Dg8cozqgG1S/
+
+**Caption:** Summary: the clip account's caption is an unrelated Japanese New Year greeting; the clip is from xQc's Kick stream. xQc says his AI prompts are garbage because he lacks the technical words, and proposes a "translator" that turns his mumbo jumbo into good prompts. Lauren Tan (@poteto, Grok Bot) tells him it already exists: talk naturally about what you want, and it finds the words you don't know, fills in the blanks, and rephrases your ask like a real game developer would, idea intact.
+
+**On screen:** xQc at his stream setup talking with the Grok Bot "Lauren" (@poteto); chat interface visible, plus example Unreal Engine work on a desert truck course. The translator skill is /reframe from Lauren Tan's pstack collection: it teaches you the domain's expert vocabulary (8–12 terms) and rewrites your plain-language ask with it — e.g. "sunlight bounces off the walls and lights the room" becomes "use global illumination to simulate indirect sunlight bouncing off walls." Verified repo: backnotprop/pstack (not a fork, MIT, 7,512 stars at collection); starred on Jash's GitHub on 2026-12-14.
