@@ -4432,3 +4432,15 @@ A man with glasses and a black shirt explains a four-part document processing fr
 **Caption:** NVIDIA just open-sourced its own Skydive, and it never touches your laptop. NOCA gives the AI agent its own computer, locked in a sandbox, and it stops for your OK before it pays for anything. Free, open source, set up from one terminal; comment SANDBOX for every command in order.
 
 **On screen:** Animated explainer: NOCA vs OpenAI's Skydive. Skydive runs on your Mac and sees your email/files; NOCA boots its own VM from one terminal (curl install, free build.nvidia.com key, `noca vm create`, `noca sandbox create` + link), demo-books two NY–Boston train tickets ($148), stops at checkout for an approval command before paying, logs every action, and can be wiped with `noca vm destroy`. Bring your own model. Verified repo: NVIDIA/NOCA (not a fork, Apache-2.0, Python, 3,535 stars at collection); starred on Jash's GitHub on 2026-12-21.
+<!-- file: 2026-12-20-DhLZ3Ihse2j.md -->
+### NOCA: NVIDIA's open-source computer agent that runs in its own sandbox
+
+- Date: 2026-12-20 09:09:39
+- Type: reel
+- Author: @ashutoshwithclaude — not an Isaac Flath post; added manually on 2026-12-21 from a reel Jash sent for this library, asking how it differs from Muse
+- URL: https://www.instagram.com/reel/DhLZ3Ihse2j/
+
+**Caption:** "NVIDIA just open-sourced its own Skydive, and it never touches your laptop. NOCA gives the AI agent its own computer. It's locked in a sandbox and it stops for your OK before it pays for anything. It's free, open source, and you set it up from one terminal. Comment SANDBOX and I'll send you every command, in order." Hashtags: #nvidia #aiagents #opensource #claude #computeruse
+
+**On screen:** An animated explainer set in a dark 3D studio with green neon accents: a presenter and a small orange robot walk through NOCA (NVIDIA Open Computer Agent), positioned against OpenAI's "Skydive," which runs on your own Mac and can see your email, files, and photos. NOCA instead boots its own isolated virtual machine from one terminal (install via a curl one-liner, free API key from build.nvidia.com, `noca vm create` boots a desktop named "calm-heron," `noca sandbox create` + `noca sandbox link` lock the agent in). The demo task books two train tickets New York to Boston ($148): the agent clicks and types inside the sandbox only, stops at checkout with "WAITING FOR YOUR APPROVAL," and pays only after `noca task respond --decision approve`. Every action is logged; if something breaks, `noca vm destroy` deletes the machine and the user's laptop is untouched. Bring your own model — NOCA itself ships no model, which is why it's free.
+
