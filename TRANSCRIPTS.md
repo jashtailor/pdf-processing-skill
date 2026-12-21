@@ -4424,3 +4424,11 @@ A man with glasses and a black shirt explains a four-part document processing fr
 **Caption:** Summary: the clip account's caption is an unrelated Japanese New Year greeting; the clip is from xQc's Kick stream. xQc says his AI prompts are garbage because he lacks the technical words, and proposes a "translator" that turns his mumbo jumbo into good prompts. Lauren Tan (@poteto, Grok Bot) tells him it already exists: talk naturally about what you want, and it finds the words you don't know, fills in the blanks, and rephrases your ask like a real game developer would, idea intact.
 
 **On screen:** xQc at his stream setup talking with the Grok Bot "Lauren" (@poteto); chat interface visible, plus example Unreal Engine work on a desert truck course. The translator skill is /reframe from Lauren Tan's pstack collection: it teaches you the domain's expert vocabulary (8–12 terms) and rewrites your plain-language ask with it — e.g. "sunlight bounces off the walls and lights the room" becomes "use global illumination to simulate indirect sunlight bouncing off walls." Verified repo: backnotprop/pstack (not a fork, MIT, 7,512 stars at collection); starred on Jash's GitHub on 2026-12-14.
+
+## 2026-12-20 — DhLZ3Ihse2j — NVIDIA NOCA (NVIDIA Open Computer Agent)
+
+- URL: https://www.instagram.com/reel/DhLZ3Ihse2j/
+
+**Caption:** NVIDIA just open-sourced its own Skydive, and it never touches your laptop. NOCA gives the AI agent its own computer, locked in a sandbox, and it stops for your OK before it pays for anything. Free, open source, set up from one terminal; comment SANDBOX for every command in order.
+
+**On screen:** Animated explainer: NOCA vs OpenAI's Skydive. Skydive runs on your Mac and sees your email/files; NOCA boots its own VM from one terminal (curl install, free build.nvidia.com key, `noca vm create`, `noca sandbox create` + link), demo-books two NY–Boston train tickets ($148), stops at checkout for an approval command before paying, logs every action, and can be wiped with `noca vm destroy`. Bring your own model. Verified repo: NVIDIA/NOCA (not a fork, Apache-2.0, Python, 3,535 stars at collection); starred on Jash's GitHub on 2026-12-21.
