@@ -4444,3 +4444,27 @@ A man with glasses and a black shirt explains a four-part document processing fr
 
 **On screen:** An animated explainer set in a dark 3D studio with green neon accents: a presenter and a small orange robot walk through NOCA (NVIDIA Open Computer Agent), positioned against OpenAI's "Skydive," which runs on your own Mac and can see your email, files, and photos. NOCA instead boots its own isolated virtual machine from one terminal (install via a curl one-liner, free API key from build.nvidia.com, `noca vm create` boots a desktop named "calm-heron," `noca sandbox create` + `noca sandbox link` lock the agent in). The demo task books two train tickets New York to Boston ($148): the agent clicks and types inside the sandbox only, stops at checkout with "WAITING FOR YOUR APPROVAL," and pays only after `noca task respond --decision approve`. Every action is logged; if something breaks, `noca vm destroy` deletes the machine and the user's laptop is untouched. Bring your own model — NOCA itself ships no model, which is why it's free.
 
+<!-- file: 2026-12-21-DhNv_O3zdbn.md -->
+### After the abstract and introduction, Joe skips ahead to the figures and results. For this
+
+- Date: 2026-12-21 07:00:57
+- Type: reel
+- Author: @thisisorangechalk (Orange Chalk)
+- URL: https://www.instagram.com/reel/DhNv_O3zdbn/
+
+**Caption:** After the abstract and introduction, Joe skips ahead to the figures and results. For this AI agents paper, he starts with two questions. What tasks did they test, and how did the agents work together?
+
+Watch the full episode with Joe Barrow. Comment "SCALE" and I'll DM you the link.
+
+**On screen:** Source: automated media description returned by instagram-cli `media-understanding`. The CLI exposes no media file or frame, so the video/image was not viewed directly; the description below is the only visual evidence and is reproduced as returned.
+
+A man with curly hair, glasses, and headphones speaks directly to camera about how researchers efficiently read scientific papers. He advises against reading end-to-end, explaining that it leads to distraction and wasted time. Using the example paper 'Towards a Science of Scaling Agent Systems,' he outlines his method: start with the abstract and introduction, skip related work initially, then jump to overview figures, benchmark tables, and architecture diagrams (showing MAS Independent, Decentralized, Centralized, Hybrid), followed by results sections and experimental setup. He describes the typical paper structure—introduction, related work, definitions/architecture, experiments/results, conclusion—and notes related work sometimes moves. He recommends returning to methods after understanding results, eventually covering everything else. The tone is instructional and conversational, with screen overlays showing paper titles, a Finance Agent accuracy box plot, and a benchmarks table. The video concludes with a call-to-action to comment 'SCALE' for the full episode.
+
+### On-screen or spoken text quoted in the description
+
+- [none quoted]
+
+### Gaps
+
+- Exact slide/overlay text, terminal output, table cells, and chart values beyond what the description quotes: [not visible]
+

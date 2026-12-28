@@ -1,10 +1,10 @@
 {
  "account": "isaac_flath",
- "collected_at": "2026-11-30",
- "newest_created_at": "2026-11-24 12:02:03",
- "newest_reel_created_at": "2026-11-24 12:02:03",
+ "collected_at": "2026-12-28",
+ "newest_created_at": "2026-12-21 07:00:57",
+ "newest_reel_created_at": "2026-12-21 07:00:57",
  "counts": {
-  "reel": 155,
+  "reel": 156,
   "highlight": 16,
   "story": 8,
   "post": 1
@@ -1630,6 +1630,15 @@
    "post_id": "18096838043184448",
    "shortcode": "DgIw8wrhwJb",
    "local_file": "2026-11-24-DgIw8wrhwJb.md",
+   "has_visual_description": true
+  },
+  {
+   "url": "https://www.instagram.com/reel/DhNv_O3zdbn/",
+   "date": "2026-12-21 07:00:57",
+   "type": "reel",
+   "post_id": "17984541464918510",
+   "shortcode": "DhNv_O3zdbn",
+   "local_file": "2026-12-21-DhNv_O3zdbn.md",
    "has_visual_description": true
   }
  ]
