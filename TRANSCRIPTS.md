@@ -4468,3 +4468,17 @@ A man with curly hair, glasses, and headphones speaks directly to camera about h
 
 - Exact slide/overlay text, terminal output, table cells, and chart values beyond what the description quotes: [not visible]
 
+
+## 2026-12-29 — Five public cybersecurity projects (@remy.engineering)
+
+- Type: reel
+- Author: @remy.engineering
+- URL: https://www.instagram.com/reel/Dhib1ORqMUM/
+
+**Caption:** some of the most powerful cybersecurity tools on the internet are completely public. from open-source intelligence (osint) and internet-connected device discovery to ai-powered security testing and vulnerability research, github is full of projects most people have never heard of.
+
+**Transcript (spoken):** "Warning, I'm about to show you some of the most dangerous cybersecurity projects on the internet. Projects that directly threaten our comforting illusion of digital privacy. And of course, everything is public. The first profile I found was Soxoj. This guy casually developed Maigret, an open source tool for analyzing publicly available online profiles. Then there's John Matherly, the creator of Shodan. He basically built Google, but for internet-connected devices instead of websites. Next, I found Megadose. He developed Holehe, a tool designed to investigate the digital footprint associated with an email address. Then there's 0x4m4. Apparently traditional cybersecurity tools weren't enough, so he decided to combine them with artificial intelligence. Called HexStrike. And finally, Keygraph. They're behind Shannon, an AI-powered security testing tool designed to discover vulnerabilities in applications. And the best part? The projects are public, their documentation is public, and most of them are open source. Absolutely shameless."
+
+**On screen:** GitHub profile/project pages for soxoj (Maigret — "Collect a dossier on a person by username from 6K websites", Python, 42.3k stars shown), Shodan ("Search Engine for the Internet of Everything"), megadose (holehe, Python, 16.2k stars shown), 0x4m4 (hexstrike-ai — "advanced MCP server that lets AI agents autonomously run 150+ cybersecurity tools", Python, 17.2k stars shown), and KeygraphHQ's Shannon.
+
+**Verified repos (2026-12-30):** soxoj/maigret (42,401 stars), megadose/holehe (16,226), 0x4m4/hexstrike-ai (17,353), KeygraphHQ/shannon (55,513) — all real repos, not forks; all four starred on jashtailor and verified. Shodan is a hosted service (shodan.io), no repo to star.
